@@ -6,6 +6,8 @@ import Chatbot from './components/Chatbot';
 import Analysis from './components/Analysis';
 import TwitterEngagement from './components/TwitterEngagement';
 import YoutubeDashboard from './components/YoutubeDashboard';
+import Login from './components/Login';
+import Signup from './components/Signup';
 import './App.css';
 
 function App() {
@@ -17,6 +19,8 @@ function App() {
         <main className="container mx-auto mt-8 px-4">
           <Routes>
             <Route path="/" element={<Dashboard />} />
+            <Route path="/login" element={<Login />} />
+            <Route path="/signup" element={<Signup />} />
             <Route path="/social-buzz" element={<SocialBuzz />} />
             <Route path="/chatbot" element={<Chatbot />} />
             <Route path="/twitter-engagement" element={<TwitterEngagement />} />
@@ -82,6 +86,26 @@ function Header() {
                 }`}
               >
                 Ask AI
+              </Link>
+            </li>
+            <li>
+              <Link
+                to="/login"
+                className={`text-xl font-semibold hover:text-yellow-300 transition-colors ${
+                  location.pathname === '/login' ? 'text-yellow-300' : ''
+                }`}
+              >
+                Login
+              </Link>
+            </li>
+            <li>
+              <Link
+                to="/signup"
+                className={`text-xl font-semibold hover:text-yellow-300 transition-colors ${
+                  location.pathname === '/signup' ? 'text-yellow-300' : ''
+                }`}
+              >
+                Sign Up
               </Link>
             </li>
           </ul>
